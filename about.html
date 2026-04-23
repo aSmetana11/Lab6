@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Сторінка Про мене для персонального сайту-портфоліо." />
+  <title>AS Portfolio | Про мене</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html"><span class="logo-mark">AS</span><span class="logo-text">AS Portfolio</span></a>
+      <nav class="site-nav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a class="active" href="about.html">Про мене</a></li>
+          <li><a href="portfolio.html">Портфоліо</a></li>
+          <li><a href="skills.html">Навички</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Увімкнути темну тему" aria-pressed="false">☾</button>
+      <a class="btn btn-primary" href="contacts.html">Швидкий зв’язок</a>
+    </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-top reveal">
+      <div class="container two-col-layout">
+        <div>
+          <p class="eyebrow">About me</p>
+          <h1>Хто я</h1>
+          <p class="lead">Я студент, який навчається в ІТ-напрямі та розвиває навички у сфері вебдизайну і фронтенд-розробки.</p>
+          <p>
+            У своїх навчальних проєктах я поєдную продуману структуру сторінки, сучасний візуальний стиль,
+            акуратну типографіку та логічну подачу інформації. Мені цікаво створювати інтерфейси,
+            які виглядають професійно й залишаються зручними для користувача.
+          </p>
+        </div>
+        <div class="card gradient-card page-illustration"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft reveal">
+      <div class="container">
+        <div class="card-grid three-cols">
+          <article class="card info-card"><h3>Освіта</h3><p>Отримую знання з вебтехнологій, дизайну інтерфейсів та основ розробки.</p></article>
+          <article class="card info-card"><h3>Цілі</h3><p>Хочу розвиватися у сфері UI/UX та фронтенду, створюючи якісні цифрові продукти.</p></article>
+          <article class="card info-card"><h3>Сильні сторони</h3><p>Уважність до деталей, любов до порядку в макеті та прагнення до цілісного стилю.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Timeline</p>
+          <h2>Короткий таймлайн розвитку</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item card">
+            <span class="timeline-year">2024</span>
+            <h3>Початок роботи з Figma</h3>
+            <p>Опанування базових інструментів, створення перших макетів та компонентів.</p>
+          </article>
+          <article class="timeline-item card">
+            <span class="timeline-year">2025</span>
+            <h3>Розвиток UI-напряму</h3>
+            <p>Використання сіток, карток, типографіки та побудова багатосторінкових макетів.</p>
+          </article>
+          <article class="timeline-item card">
+            <span class="timeline-year">2026</span>
+            <h3>Перехід до HTML/CSS</h3>
+            <p>Верстка макетів, робота з семантичними тегами та стилізація сторінок.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <button class="to-top" type="button" data-to-top aria-label="Повернутися догори">↑</button>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <a class="logo footer-logo" href="index.html"><span class="logo-mark">AS</span><span class="logo-text">AS Portfolio</span></a>
+        <p class="footer-copy">Навчальний HTML/CSS-проєкт.</p>
+      </div>
+      <ul class="footer-nav">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="portfolio.html">Портфоліо</a></li>
+        <li><a href="skills.html">Навички</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

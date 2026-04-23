@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Сторінка Портфоліо для персонального сайту-портфоліо." />
+  <title>AS Portfolio | Портфоліо</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html"><span class="logo-mark">AS</span><span class="logo-text">AS Portfolio</span></a>
+      <nav class="site-nav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про мене</a></li>
+          <li><a class="active" href="portfolio.html">Портфоліо</a></li>
+          <li><a href="skills.html">Навички</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Увімкнути темну тему" aria-pressed="false">☾</button>
+        <a class="btn btn-primary" href="contacts.html">Швидкий зв’язок</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-top reveal">
+      <div class="container">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Мої роботи</h1>
+        <p class="lead">Сторінка демонструє навчальні макети та вебпроєкти. За допомогою JavaScript тут реалізовано фільтрацію робіт і модальне вікно з детальним описом.</p>
+
+        <ul class="filters" aria-label="Категорії робіт">
+          <li><a class="filter active" href="#" data-filter="all">Усі</a></li>
+          <li><a class="filter" href="#" data-filter="landing">Landing</a></li>
+          <li><a class="filter" href="#" data-filter="portfolio">Portfolio</a></li>
+          <li><a class="filter" href="#" data-filter="dashboard">Dashboard</a></li>
+        </ul>
+
+        <div class="card-grid three-cols">
+          <article class="card project-card" data-category="landing">
+            <div class="project-preview gradient-card"></div>
+            <h3>Landing page</h3>
+            <p class="project-meta">Landing</p>
+            <p>Світлий односторінковий сайт із hero-блоком, секцією переваг і закликом до дії.</p>
+            <button class="btn btn-secondary project-open" type="button" data-open-modal data-title="Landing page" data-category-label="Landing" data-description="Навчальний лендинг із чіткою структурою, акцентним hero-блоком і секціями для презентації продукту або послуги." data-tags="HTML,CSS,Hero section,CTA">Детальніше</button>
+          </article>
+
+          <article class="card project-card" data-category="portfolio">
+            <div class="project-preview gradient-card"></div>
+            <h3>Personal portfolio</h3>
+            <p class="project-meta">Portfolio</p>
+            <p>Персональний сайт із багатосторінковою структурою, навігацією та окремими розділами.</p>
+            <button class="btn btn-secondary project-open" type="button" data-open-modal data-title="Personal portfolio" data-category-label="Portfolio" data-description="Проєкт персонального сайту-портфоліо з окремими сторінками, мінімалістичним стилем і логічною подачею інформації." data-tags="HTML,CSS,Multi-page,Portfolio">Детальніше</button>
+          </article>
+
+          <article class="card project-card" data-category="dashboard">
+            <div class="project-preview gradient-card"></div>
+            <h3>Mobile app concept</h3>
+            <p class="project-meta">Dashboard</p>
+            <p>Концепт мобільного застосунку з картками, іконками та блоками з основною інформацією.</p>
+            <button class="btn btn-secondary project-open" type="button" data-open-modal data-title="Mobile app concept" data-category-label="Dashboard" data-description="Інтерфейсна концепція для мобільного застосунку, де акцент зроблено на візуальній ієрархії та картковій подачі контенту." data-tags="UI,Concept,Cards,Mobile">Детальніше</button>
+          </article>
+
+          <article class="card project-card" data-category="dashboard">
+            <div class="project-preview gradient-card"></div>
+            <h3>Dashboard UI</h3>
+            <p class="project-meta">Dashboard</p>
+            <p>Інформаційна панель зі статистичними блоками, навігацією та елементами аналітики.</p>
+            <button class="btn btn-secondary project-open" type="button" data-open-modal data-title="Dashboard UI" data-category-label="Dashboard" data-description="Макет інформаційної панелі, орієнтований на зручне сприйняття даних, швидку навігацію та сучасний візуальний стиль." data-tags="Dashboard,Analytics,Cards,UI">Детальніше</button>
+          </article>
+
+          <article class="card project-card" data-category="landing">
+            <div class="project-preview gradient-card"></div>
+            <h3>Education page</h3>
+            <p class="project-meta">Landing</p>
+            <p>Сторінка для онлайн-курсів із каталогом програм, перевагами та секцією реєстрації.</p>
+            <button class="btn btn-secondary project-open" type="button" data-open-modal data-title="Education page" data-category-label="Landing" data-description="Навчальна сторінка для презентації освітнього продукту, де поєднані картки, структурований контент і зручний шлях користувача." data-tags="Education,Landing,Content,UI">Детальніше</button>
+          </article>
+
+          <article class="card project-card" data-category="portfolio">
+            <div class="project-preview gradient-card"></div>
+            <h3>Contact layout</h3>
+            <p class="project-meta">Portfolio</p>
+            <p>Композиція сторінки з контактами, формою зворотного зв’язку та стилізованим футером.</p>
+            <button class="btn btn-secondary project-open" type="button" data-open-modal data-title="Contact layout" data-category-label="Portfolio" data-description="Сторінка контактів із продуманою структурою, акцентом на формі зворотного зв’язку та зручному доступі до контактної інформації." data-tags="Contacts,Form,Layout,UX">Детальніше</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" data-modal aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-top">
+        <div>
+          <p class="eyebrow">Project details</p>
+          <h2 id="modalTitle" data-modal-title>Проєкт</h2>
+          <p class="project-meta" data-modal-category>Навчальний проєкт</p>
+        </div>
+        <button class="modal-close" type="button" data-close-modal aria-label="Закрити">×</button>
+      </div>
+      <div class="modal-preview gradient-card"></div>
+      <p data-modal-text>Опис проєкту.</p>
+      <div class="modal-tags" data-modal-tags></div>
+    </div>
+  </div>
+
+  <button class="to-top" type="button" data-to-top aria-label="Повернутися догори">↑</button>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <a class="logo footer-logo" href="index.html"><span class="logo-mark">AS</span><span class="logo-text">AS Portfolio</span></a>
+        <p class="footer-copy">Навчальний HTML/CSS/JS-проєкт.</p>
+      </div>
+      <ul class="footer-nav">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про мене</a></li>
+        <li><a href="skills.html">Навички</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
